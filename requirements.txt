@@ -1,0 +1,6 @@
+customtkinter
+pillow
+psycopg2-binary
+bcrypt
+python-dotenv
+
